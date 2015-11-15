@@ -48,8 +48,6 @@
 **A:** Отключением Flash-плагина. Для потокового видео придумали livestreamer.
  
 **Q:** Не меняется раскладка. Что делать?  
-**A:** Прописывать в автозагрузку: `setxkbmap -model pc105 -layout us,ru -variant -option grp:alt_shift_toggle,grp_led`, где alt_shift клавиши переключения.  
-В deb-based оно прописывается в [/etc/default/keyboard](http://pastebin.com/Xw5ZhuCV)  
-В остальных создается файл [/etc/X11/xorg.conf.d/50-keyboard.conf](http://pastebin.com/cJUwdeXE)
+**A:** Универсальное решение [тут](Раскладкопроблемы)
  
 **Ответы на многие другие вопросы можно найти в [Arch Wiki](https://wiki.archlinux.org/)**, руководства из нее почти всегда применимы и (при соответствующей адаптации) для остальных дистрибутивов.
