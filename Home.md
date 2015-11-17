@@ -1,4 +1,4 @@
-Перед тем, как начать что-то делать, прочти [памятку](https://github.com/sosacher/2ch_s/wiki/%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BA%D0%B0).
+**Перед тем, как начать что-то делать, прочти**** [памятку]**(https://github.com/sosacher/2ch_s/wiki/%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BA%D0%B0).
 
 Прежде чем задать вопрос в треде внимательно прочти [FAQ](https://github.com/sosacher/2ch_s/wiki/FAQ) возможно ответ на твой вопрос есть там.
 
